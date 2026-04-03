@@ -1,6 +1,10 @@
 # HUGO and Codespaces issue
 
-! Do not use this repo for any of you work, this is a debugging repo.
+This repository is a proof-of-concept (POC) for running a [Hugo](https://gohugo.io/) static site inside [GitHub Codespaces](https://github.com/features/codespaces). It investigates an issue where Hugo, when served from a Codespace with port forwarding, renders a blank page — whereas running the same site locally works as expected.
+
+The repo contains a minimal Hugo site (using the [Ananke](https://github.com/theNewDynamic/gohugo-theme-ananke) theme) and a pre-configured Dev Container so the environment can be reproduced exactly in Codespaces.
+
+> ⚠️ Do not use this repo for any of your work — this is a debugging/investigation repo only.
 
 ## The issue
 
